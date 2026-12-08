@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plant Care Reminder</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>🌿 Plant Care Reminder</h1>
+        <p>Your plants, our responsibility!</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h2>Welcome to Your Green Garden 🌱</h2>
+            <p>
+                Keep your plants healthy and happy.
+                Manage watering and receive reminders.
+            </p>
+        </section>
+
+        <!-- Add Plant Section -->
+        <section class="form-section">
+
+            <h2>🪴 Add Your Plant</h2>
+
+            <label for="plantName">Select Plant Name</label>
+
+            <select id="plantName">
+                <option value="Money Plant">Money Plant</option>
+                <option value="Tulsi">Tulsi</option>
+                <option value="Aloe Vera">Aloe Vera</option>
+                <option value="Snake Plant">Snake Plant</option>
+                <option value="Rose">Rose</option>
+                <option value="Peace Lily">Peace Lily</option>
+            </select>
+
+            <label for="potSize">Select Pot Size</label>
+
+            <select id="potSize">
+                <option value="small">Small Pot</option>
+                <option value="medium" selected>Medium Pot</option>
+                <option value="large">Large Pot</option>
+            </select>
+
+            <!-- Water Calculator -->
+            <div class="water-box">
+
+                <h3>💧 Recommended Water Amount</h3>
+
+                <h2 id="waterDisplay">100 ml</h2>
+
+                <p id="intervalDisplay">
+                    Check soil regularly
+                </p>
+
+                <p class="water-note">
+                    Water quantity is an estimated
+                    recommendation. Check soil moisture
+                    before watering.
+                </p>
+
+            </div>
+
+            <button type="button" id="addBtn" class="add-btn">
+                ➕ Add Plant
+            </button>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+        <!-- My Plants -->
+        <section class="plants-section">
+
+            <h2>🌱 My Plants</h2>
+
+            <p>View and manage your saved plants here.</p>
+
+            <!-- JavaScript will display plant cards here -->
+            <div id="plantList" aria-live="polite"></div>
+
+        </section>
+
+        <!-- Notification Section -->
+        <section class="notification-section">
+
+            <h2>🔔 Watering Notifications</h2>
+
+            <p>
+                Enable notifications to receive
+                reminders for your plants.
+            </p>
+
+            <button type="button" id="notificationBtn" class="notify-btn">
+                🔔 Enable Notifications
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>🌿 Plant Care Reminder</h3>
+        <p>Grow Green, Live Green!</p>
+        <p>© 2026 Plant Care Reminder Application</p>
+    </footer>
+
+    <!-- Connect JavaScript -->
+    <script src="/script.js"></script>
+
+</body>
+
+</html>

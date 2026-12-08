@@ -1,0 +1,20 @@
+{
+    "name": "plant-care-reminder",
+    "version": "1.0.0",
+    "description": "Plant Care Reminder Application with watering notifications",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "keywords": [
+        "plant-care",
+        "plant-reminder",
+        "watering"
+    ],
+    "author": "Student",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.21.2"
+    }
+}

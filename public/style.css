@@ -1,0 +1,298 @@
+/* =====================================
+   PLANT CARE REMINDER APPLICATION
+   ===================================== */
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #edf7ee;
+    color: #263b2b;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #145c32, #43a66b);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 16px;
+    color: #e4f7e9;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+/* Common Sections */
+.welcome,
+.form-section,
+.plants-section,
+.notification-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(27, 77, 42, 0.09);
+}
+
+/* Welcome Section */
+.welcome {
+    text-align: center;
+    background: #d8f0dd;
+    border-left: 6px solid #299653;
+}
+
+.welcome h2 {
+    color: #176333;
+    margin-bottom: 10px;
+}
+
+/* Section Headings */
+h2 {
+    color: #216b3a;
+    margin-bottom: 18px;
+    font-size: 23px;
+}
+
+h3 {
+    margin-bottom: 12px;
+    color: #267442;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    color: #355b40;
+}
+
+/* Select Boxes */
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #b9d9c1;
+    border-radius: 9px;
+    font-size: 16px;
+    background: #fafffa;
+    color: #263b2b;
+    outline: none;
+    cursor: pointer;
+}
+
+select:focus {
+    border-color: #299653;
+    box-shadow: 0 0 5px rgba(41, 150, 83, 0.3);
+}
+
+/* Water Calculator */
+.water-box {
+    margin-top: 22px;
+    margin-bottom: 20px;
+    padding: 23px;
+    text-align: center;
+    background: linear-gradient(135deg, #e1f6e7, #c8ebd3);
+    border: 1px solid #a8d9b5;
+    border-radius: 14px;
+}
+
+.water-box h3 {
+    color: #176333;
+}
+
+.water-box h2 {
+    color: #08783b;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.water-box p {
+    color: #42614a;
+    margin: 8px 0;
+}
+
+.water-note {
+    font-size: 12px;
+    color: #526b57;
+}
+
+/* Buttons */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Add Button */
+.add-btn {
+    width: 100%;
+    background: #218b49;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #146a35;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Message */
+#message {
+    margin-top: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Plant List */
+#plantList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+/* Individual Plant Card */
+.plant-card {
+    background: #f5fbf6;
+    border: 1px solid #c8e4ce;
+    border-radius: 13px;
+    padding: 18px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.plant-card h3 {
+    font-size: 20px;
+    color: #176333;
+}
+
+.plant-card p {
+    margin: 10px 0;
+    color: #435a48;
+    font-size: 14px;
+}
+
+/* Watered Button */
+.plant-card button {
+    background: #218b49;
+    color: white;
+    margin: 6px 4px 0 0;
+}
+
+.plant-card button:hover {
+    background: #146a35;
+}
+
+/* Delete Button */
+.plant-card .delete-btn {
+    background: #d94b4b;
+    color: white;
+}
+
+.plant-card .delete-btn:hover {
+    background: #a92525;
+}
+
+/* Notifications Section */
+.notification-section {
+    text-align: center;
+    background: #f0f8ed;
+}
+
+.notify-btn {
+    background: #e5a52d;
+    color: white;
+    margin-top: 15px;
+}
+
+.notify-btn:hover {
+    background: #c58715;
+}
+
+/* Footer */
+.footer {
+    background: #174d2c;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 35px;
+}
+
+.footer h3 {
+    color: white;
+}
+
+.footer p {
+    margin: 5px 0;
+    color: #d9efdf;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+
+    .header {
+        padding: 25px 12px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .welcome,
+    .form-section,
+    .plants-section,
+    .notification-section {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .water-box h2 {
+        font-size: 30px;
+    }
+
+    #plantList {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        font-size: 14px;
+    }
+}
